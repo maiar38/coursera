@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Travel Recommendation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="search-container">
+        <input
+          type="text"
+          id="search"
+          placeholder="Search (beach, temple, country)..."
+        />
+        <button id="btnSearch" onclick="search()">Search</button>
+        <button id="btnClear" onclick="clearSearch()">Clear</button>
+      </div>
+    </nav>
+
+    <header>
+      <div class="container">
+        <h1 class="hero-title">Welcome to Travel Recommendation 🌍</h1>
+        <p class="hero-subtitle">
+          Your journey to discovery starts here. Find the best beaches, temples,
+          and countries!
+        </p>
+        <a href="#results" class="btn-cta">Explore Now</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="results"></div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
